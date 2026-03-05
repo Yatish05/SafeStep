@@ -1,0 +1,486 @@
+{
+    "nodes": [
+        {
+            "id": "n1",
+            "lat": 30.7600,
+            "lon": 76.8046,
+            "name": "Sector 1 (Capitol Complex)"
+        },
+        {
+            "id": "n2",
+            "lat": 30.7580,
+            "lon": 76.7900,
+            "name": "Sector 2"
+        },
+        {
+            "id": "n3",
+            "lat": 30.7550,
+            "lon": 76.7800,
+            "name": "Sector 3"
+        },
+        {
+            "id": "n4",
+            "lat": 30.7520,
+            "lon": 76.7700,
+            "name": "Sector 4"
+        },
+        {
+            "id": "n5",
+            "lat": 30.7500,
+            "lon": 76.8150,
+            "name": "Sukhna Lake"
+        },
+        {
+            "id": "n6",
+            "lat": 30.7550,
+            "lon": 76.8080,
+            "name": "Rock Garden"
+        },
+        {
+            "id": "n7",
+            "lat": 30.7450,
+            "lon": 76.8000,
+            "name": "Sector 7"
+        },
+        {
+            "id": "n8",
+            "lat": 30.7420,
+            "lon": 76.7900,
+            "name": "Sector 8"
+        },
+        {
+            "id": "n9",
+            "lat": 30.7400,
+            "lon": 76.7800,
+            "name": "Sector 9"
+        },
+        {
+            "id": "n10",
+            "lat": 30.7500,
+            "lon": 76.7850,
+            "name": "Sector 10 (Museum)"
+        },
+        {
+            "id": "n11",
+            "lat": 30.7650,
+            "lon": 76.7750,
+            "name": "PGI Hospital"
+        },
+        {
+            "id": "n12",
+            "lat": 30.7600,
+            "lon": 76.7700,
+            "name": "PEC University"
+        },
+        {
+            "id": "n14",
+            "lat": 30.7500,
+            "lon": 76.7650,
+            "name": "Sector 14 (PU)"
+        },
+        {
+            "id": "n15",
+            "lat": 30.7500,
+            "lon": 76.7550,
+            "name": "Sector 15"
+        },
+        {
+            "id": "n16",
+            "lat": 30.7480,
+            "lon": 76.7700,
+            "name": "Rose Garden"
+        },
+        {
+            "id": "n17",
+            "lat": 30.7400,
+            "lon": 76.7800,
+            "name": "Sector 17 Market"
+        },
+        {
+            "id": "n17b",
+            "lat": 30.7380,
+            "lon": 76.7820,
+            "name": "ISBT 17"
+        },
+        {
+            "id": "n18",
+            "lat": 30.7350,
+            "lon": 76.7950,
+            "name": "Sector 18"
+        },
+        {
+            "id": "n19",
+            "lat": 30.7300,
+            "lon": 76.8050,
+            "name": "Sector 19"
+        },
+        {
+            "id": "n20",
+            "lat": 30.7250,
+            "lon": 76.8150,
+            "name": "Sector 20"
+        },
+        {
+            "id": "n21",
+            "lat": 30.7280,
+            "lon": 76.7900,
+            "name": "Sector 21"
+        },
+        {
+            "id": "n22",
+            "lat": 30.7350,
+            "lon": 76.7750,
+            "name": "Sector 22 Market"
+        },
+        {
+            "id": "n23",
+            "lat": 30.7380,
+            "lon": 76.7650,
+            "name": "Sector 23"
+        },
+        {
+            "id": "n24",
+            "lat": 30.7420,
+            "lon": 76.7550,
+            "name": "Sector 24"
+        },
+        {
+            "id": "n26",
+            "lat": 30.7200,
+            "lon": 76.8250,
+            "name": "Sector 26 (Engineers)"
+        },
+        {
+            "id": "n27",
+            "lat": 30.7180,
+            "lon": 76.8100,
+            "name": "Sector 27"
+        },
+        {
+            "id": "n28",
+            "lat": 30.7150,
+            "lon": 76.8000,
+            "name": "Sector 28"
+        },
+        {
+            "id": "n32",
+            "lat": 30.7050,
+            "lon": 76.7850,
+            "name": "GMCH 32 Hospital"
+        },
+        {
+            "id": "n33",
+            "lat": 30.7120,
+            "lon": 76.7750,
+            "name": "Sector 33"
+        },
+        {
+            "id": "n34",
+            "lat": 30.7220,
+            "lon": 76.7680,
+            "name": "Sector 34"
+        },
+        {
+            "id": "n35",
+            "lat": 30.7250,
+            "lon": 76.7580,
+            "name": "Sector 35"
+        },
+        {
+            "id": "n36",
+            "lat": 30.7280,
+            "lon": 76.7480,
+            "name": "Sector 36"
+        },
+        {
+            "id": "n37",
+            "lat": 30.7320,
+            "lon": 76.7380,
+            "name": "Sector 37"
+        },
+        {
+            "id": "n43",
+            "lat": 30.7150,
+            "lon": 76.7400,
+            "name": "ISBT 43"
+        },
+        {
+            "id": "n44",
+            "lat": 30.7080,
+            "lon": 76.7500,
+            "name": "Sector 44"
+        },
+        {
+            "id": "n45",
+            "lat": 30.7020,
+            "lon": 76.7600,
+            "name": "Sector 45"
+        },
+        {
+            "id": "n46",
+            "lat": 30.6980,
+            "lon": 76.7720,
+            "name": "Sector 46"
+        },
+        {
+            "id": "n47",
+            "lat": 30.6920,
+            "lon": 76.7850,
+            "name": "Sector 47"
+        }
+    ],
+    "edges": [
+        {
+            "id": "e1",
+            "from": "n1",
+            "to": "n2",
+            "distance": 1.4
+        },
+        {
+            "id": "e2",
+            "from": "n2",
+            "to": "n3",
+            "distance": 1.0
+        },
+        {
+            "id": "e3",
+            "from": "n3",
+            "to": "n4",
+            "distance": 0.9
+        },
+        {
+            "id": "e4",
+            "from": "n1",
+            "to": "n5",
+            "distance": 2.1
+        },
+        {
+            "id": "e5",
+            "from": "n5",
+            "to": "n6",
+            "distance": 0.5
+        },
+        {
+            "id": "e6",
+            "from": "n3",
+            "to": "n10",
+            "distance": 0.8
+        },
+        {
+            "id": "e7",
+            "from": "n10",
+            "to": "n17",
+            "distance": 1.2
+        },
+        {
+            "id": "e8",
+            "from": "n17",
+            "to": "n17b",
+            "distance": 0.3
+        },
+        {
+            "id": "e9",
+            "from": "n17b",
+            "to": "n22",
+            "distance": 0.8
+        },
+        {
+            "id": "e10",
+            "from": "n22",
+            "to": "n23",
+            "distance": 1.1
+        },
+        {
+            "id": "e11",
+            "from": "n23",
+            "to": "n24",
+            "distance": 1.0
+        },
+        {
+            "id": "e12",
+            "from": "n24",
+            "to": "n15",
+            "distance": 0.9
+        },
+        {
+            "id": "e13",
+            "from": "n15",
+            "to": "n14",
+            "distance": 0.7
+        },
+        {
+            "id": "e14",
+            "from": "n14",
+            "to": "n11",
+            "distance": 1.6
+        },
+        {
+            "id": "e15",
+            "from": "n11",
+            "to": "n12",
+            "distance": 0.6
+        },
+        {
+            "id": "e16",
+            "from": "n17",
+            "to": "n18",
+            "distance": 1.5
+        },
+        {
+            "id": "e17",
+            "from": "n18",
+            "to": "n19",
+            "distance": 1.2
+        },
+        {
+            "id": "e18",
+            "from": "n19",
+            "to": "n20",
+            "distance": 1.3
+        },
+        {
+            "id": "e19",
+            "from": "n20",
+            "to": "n27",
+            "distance": 1.0
+        },
+        {
+            "id": "e20",
+            "from": "n27",
+            "to": "n28",
+            "distance": 1.1
+        },
+        {
+            "id": "e21",
+            "from": "n28",
+            "to": "n32",
+            "distance": 1.4
+        },
+        {
+            "id": "e22",
+            "from": "n22",
+            "to": "n21",
+            "distance": 1.2
+        },
+        {
+            "id": "e23",
+            "from": "n21",
+            "to": "n34",
+            "distance": 2.0
+        },
+        {
+            "id": "e24",
+            "from": "n34",
+            "to": "n33",
+            "distance": 1.3
+        },
+        {
+            "id": "e25",
+            "from": "n34",
+            "to": "n35",
+            "distance": 1.1
+        },
+        {
+            "id": "e26",
+            "from": "n35",
+            "to": "n36",
+            "distance": 1.2
+        },
+        {
+            "id": "e27",
+            "from": "n36",
+            "to": "n37",
+            "distance": 1.3
+        },
+        {
+            "id": "e28",
+            "from": "n37",
+            "to": "n43",
+            "distance": 1.9
+        },
+        {
+            "id": "e29",
+            "from": "n43",
+            "to": "n44",
+            "distance": 1.2
+        },
+        {
+            "id": "e30",
+            "from": "n44",
+            "to": "n45",
+            "distance": 1.3
+        },
+        {
+            "id": "e31",
+            "from": "n45",
+            "to": "n46",
+            "distance": 1.4
+        },
+        {
+            "id": "e32",
+            "from": "n46",
+            "to": "n47",
+            "distance": 1.5
+        },
+        {
+            "id": "e33",
+            "from": "n1",
+            "to": "n6",
+            "distance": 0.5
+        },
+        {
+            "id": "e34",
+            "from": "n6",
+            "to": "n5",
+            "distance": 0.4
+        },
+        {
+            "id": "e35",
+            "from": "n10",
+            "to": "n16",
+            "distance": 0.3
+        },
+        {
+            "id": "e36",
+            "from": "n16",
+            "to": "n17",
+            "distance": 0.8
+        },
+        {
+            "id": "e37",
+            "from": "n7",
+            "to": "n8",
+            "distance": 1.0
+        },
+        {
+            "id": "e38",
+            "from": "n8",
+            "to": "n9",
+            "distance": 1.0
+        },
+        {
+            "id": "e39",
+            "from": "n9",
+            "to": "n10",
+            "distance": 1.0
+        },
+        {
+            "id": "e40",
+            "from": "n7",
+            "to": "n19",
+            "distance": 1.5
+        },
+        {
+            "id": "e41",
+            "from": "n8",
+            "to": "n18",
+            "distance": 1.5
+        },
+        {
+            "id": "e42",
+            "from": "n9",
+            "to": "n17",
+            "distance": 1.1
+        }
+    ]
+}

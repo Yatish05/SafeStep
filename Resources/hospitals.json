@@ -1,0 +1,58 @@
+[
+    {
+        "id": "H001",
+        "name": "PGIMER Hospital",
+        "latitude": 30.7650,
+        "longitude": 76.7740,
+        "category": "Hospital",
+        "priorityLevel": 1
+    },
+    {
+        "id": "H002",
+        "name": "GMSH Sector 16",
+        "latitude": 30.7500,
+        "longitude": 76.7780,
+        "category": "Hospital",
+        "priorityLevel": 1
+    },
+    {
+        "id": "H003",
+        "name": "GMCH Sector 32",
+        "latitude": 30.7100,
+        "longitude": 76.7850,
+        "category": "Hospital",
+        "priorityLevel": 1
+    },
+    {
+        "id": "H004",
+        "name": "Sector 44 Civil Hospital",
+        "latitude": 30.7040,
+        "longitude": 76.7920,
+        "category": "Hospital",
+        "priorityLevel": 2
+    },
+    {
+        "id": "H005",
+        "name": "Sector 38 Clinic",
+        "latitude": 30.7150,
+        "longitude": 76.7800,
+        "category": "Hospital",
+        "priorityLevel": 3
+    },
+    {
+        "id": "H006",
+        "name": "Sector 41 Health Centre",
+        "latitude": 30.7070,
+        "longitude": 76.7950,
+        "category": "Hospital",
+        "priorityLevel": 2
+    },
+    {
+        "id": "H007",
+        "name": "Sector 33 Dispensary",
+        "latitude": 30.7200,
+        "longitude": 76.7900,
+        "category": "Hospital",
+        "priorityLevel": 3
+    }
+]

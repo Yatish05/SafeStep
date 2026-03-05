@@ -1,0 +1,32 @@
+[
+    {
+        "latitude": 30.7050,
+        "longitude": 76.7850,
+        "riskLevel": 3,
+        "name": "Industrial Area Ph 1 Outer"
+    },
+    {
+        "latitude": 30.7180,
+        "longitude": 76.8100,
+        "riskLevel": 2,
+        "name": "Sector 27 Border"
+    },
+    {
+        "latitude": 30.7220,
+        "longitude": 76.7680,
+        "riskLevel": 4,
+        "name": "Sector 34 Near Library"
+    },
+    {
+        "latitude": 30.7400,
+        "longitude": 76.7800,
+        "riskLevel": 1,
+        "name": "Sector 17 Bus Stand Night"
+    },
+    {
+        "latitude": 30.6920,
+        "longitude": 76.7850,
+        "riskLevel": 5,
+        "name": "Sector 47 Southern Rim"
+    }
+]

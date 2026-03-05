@@ -1,0 +1,98 @@
+[
+    {
+        "name": "Chattrapati Shivaji Terminal",
+        "city": "Mumbai",
+        "latitude": 18.9402,
+        "longitude": 72.8353
+    },
+    {
+        "name": "Gateway of India",
+        "city": "Mumbai",
+        "latitude": 18.9220,
+        "longitude": 72.8347
+    },
+    {
+        "name": "Indira Gandhi International Airport",
+        "city": "Delhi",
+        "latitude": 28.5562,
+        "longitude": 77.1000
+    },
+    {
+        "name": "AIIMS Hospital",
+        "city": "Delhi",
+        "latitude": 28.5672,
+        "longitude": 77.2100
+    },
+    {
+        "name": "Lotus Temple",
+        "city": "Delhi",
+        "latitude": 28.5535,
+        "longitude": 77.2588
+    },
+    {
+        "name": "Red Fort",
+        "city": "Delhi",
+        "latitude": 28.6562,
+        "longitude": 77.2410
+    },
+    {
+        "name": "Kempegowda International Airport",
+        "city": "Bangalore",
+        "latitude": 13.1986,
+        "longitude": 77.7066
+    },
+    {
+        "name": "Lalbagh Botanical Garden",
+        "city": "Bangalore",
+        "latitude": 12.9507,
+        "longitude": 77.5844
+    },
+    {
+        "name": "Victoria Memorial",
+        "city": "Kolkata",
+        "latitude": 22.5448,
+        "longitude": 88.3426
+    },
+    {
+        "name": "Howrah Bridge",
+        "city": "Kolkata",
+        "latitude": 22.5851,
+        "longitude": 88.3316
+    },
+    {
+        "name": "Marina Beach",
+        "city": "Chennai",
+        "latitude": 13.0418,
+        "longitude": 80.2850
+    },
+    {
+        "name": "Apollo Hospital",
+        "city": "Chennai",
+        "latitude": 13.0645,
+        "longitude": 80.2520
+    },
+    {
+        "name": "Charminar",
+        "city": "Hyderabad",
+        "latitude": 17.3616,
+        "longitude": 78.4747
+    },
+    {
+        "name": "Hitech City",
+        "city": "Hyderabad",
+        "latitude": 17.4474,
+        "longitude": 78.3762
+    },
+    {
+        "name": "Amer Fort",
+        "city": "Jaipur",
+        "latitude": 26.9855,
+        "longitude": 75.8513
+    },
+    {
+        "name": "Hawa Mahal",
+        "city": "Jaipur",
+        "latitude": 26.9239,
+        "longitude": 75.8267
+    }
+]

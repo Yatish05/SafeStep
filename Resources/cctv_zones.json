@@ -1,0 +1,74 @@
+[
+    {
+        "id": "C001",
+        "name": "Sector 17 Plaza CCTV Zone",
+        "latitude": 30.7400,
+        "longitude": 76.7850,
+        "category": "CCTV",
+        "priorityLevel": 1
+    },
+    {
+        "id": "C002",
+        "name": "Rose Garden Entry CCTV",
+        "latitude": 30.7490,
+        "longitude": 76.7820,
+        "category": "CCTV",
+        "priorityLevel": 2
+    },
+    {
+        "id": "C003",
+        "name": "Sukhna Lake Entry CCTV",
+        "latitude": 30.7420,
+        "longitude": 76.8120,
+        "category": "CCTV",
+        "priorityLevel": 1
+    },
+    {
+        "id": "C004",
+        "name": "Sector 22 Market CCTV Zone",
+        "latitude": 30.7370,
+        "longitude": 76.7920,
+        "category": "CCTV",
+        "priorityLevel": 1
+    },
+    {
+        "id": "C005",
+        "name": "Sector 43 Bus Stand CCTV",
+        "latitude": 30.7080,
+        "longitude": 76.7980,
+        "category": "CCTV",
+        "priorityLevel": 1
+    },
+    {
+        "id": "C006",
+        "name": "Sector 14 CCTV Corridor",
+        "latitude": 30.7570,
+        "longitude": 76.7720,
+        "category": "CCTV",
+        "priorityLevel": 2
+    },
+    {
+        "id": "C007",
+        "name": "Elante Mall CCTV Zone",
+        "latitude": 30.7080,
+        "longitude": 76.8010,
+        "category": "CCTV",
+        "priorityLevel": 1
+    },
+    {
+        "id": "C008",
+        "name": "Sector 21 CCTV Network",
+        "latitude": 30.7390,
+        "longitude": 76.7870,
+        "category": "CCTV",
+        "priorityLevel": 2
+    },
+    {
+        "id": "C009",
+        "name": "Capitol Complex Entry CCTV",
+        "latitude": 30.7620,
+        "longitude": 76.8060,
+        "category": "CCTV",
+        "priorityLevel": 1
+    }
+]

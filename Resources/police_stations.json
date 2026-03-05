@@ -1,0 +1,82 @@
+[
+    {
+        "id": "P001",
+        "name": "Sector 17 Police Station",
+        "latitude": 30.7410,
+        "longitude": 76.7820,
+        "category": "Police",
+        "priorityLevel": 1
+    },
+    {
+        "id": "P002",
+        "name": "Sector 34 Police Post",
+        "latitude": 30.7220,
+        "longitude": 76.7680,
+        "category": "Police",
+        "priorityLevel": 2
+    },
+    {
+        "id": "P003",
+        "name": "Sector 26 Police Station",
+        "latitude": 30.7320,
+        "longitude": 76.8040,
+        "category": "Police",
+        "priorityLevel": 1
+    },
+    {
+        "id": "P004",
+        "name": "Sector 22 Police Post",
+        "latitude": 30.7360,
+        "longitude": 76.7900,
+        "category": "Police",
+        "priorityLevel": 2
+    },
+    {
+        "id": "P005",
+        "name": "Sector 36 Police Station",
+        "latitude": 30.7170,
+        "longitude": 76.7740,
+        "category": "Police",
+        "priorityLevel": 1
+    },
+    {
+        "id": "P006",
+        "name": "Sector 11 Police Post",
+        "latitude": 30.7530,
+        "longitude": 76.7700,
+        "category": "Police",
+        "priorityLevel": 2
+    },
+    {
+        "id": "P007",
+        "name": "Sector 47 Police Post",
+        "latitude": 30.6940,
+        "longitude": 76.7870,
+        "category": "Police",
+        "priorityLevel": 2
+    },
+    {
+        "id": "P008",
+        "name": "Sector 15 Police Chowki",
+        "latitude": 30.7560,
+        "longitude": 76.7780,
+        "category": "Police",
+        "priorityLevel": 3
+    },
+    {
+        "id": "P009",
+        "name": "Sector 37 Police Station",
+        "latitude": 30.7190,
+        "longitude": 76.7800,
+        "category": "Police",
+        "priorityLevel": 1
+    },
+    {
+        "id": "P010",
+        "name": "Sector 39 Police Beat Box",
+        "latitude": 30.7130,
+        "longitude": 76.7850,
+        "category": "Police",
+        "priorityLevel": 3
+    }
+]

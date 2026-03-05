@@ -1,0 +1,242 @@
+[
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-1234567890AB",
+        "name": "Sector 17 Police Station",
+        "type": "Police",
+        "latitude": 30.7410,
+        "longitude": 76.7820,
+        "description": "Main central precinct with 24/7 patrol and emergency response for the city center."
+    },
+    {
+        "id": "B2C3D4E5-F6A7-8901-BCDE-2345678901BC",
+        "name": "PGIMER Hospital",
+        "type": "Hospital",
+        "latitude": 30.7650,
+        "longitude": 76.7740,
+        "description": "Premier medical and research institution with comprehensive emergency services."
+    },
+    {
+        "id": "C3D4E5F6-A7B8-9012-CDEF-3456789012CD",
+        "name": "Sector 17 Plaza CCTV Zone",
+        "type": "CCTV Zone",
+        "latitude": 30.7400,
+        "longitude": 76.7850,
+        "description": "High-density CCTV monitoring zone in the city's main commercial pedestrian area."
+    },
+    {
+        "id": "D4E5F6A7-B8C9-0123-DEFG-4567890123DE",
+        "name": "Sector 34 Police Post",
+        "type": "Police",
+        "latitude": 30.7220,
+        "longitude": 76.7680,
+        "description": "Local beat post providing security for the commercial and educational hub of Sector 34."
+    },
+    {
+        "id": "E5F6A7B8-C9D0-1234-EFGH-5678901234EF",
+        "name": "GMSH Sector 16",
+        "type": "Hospital",
+        "latitude": 30.7500,
+        "longitude": 76.7780,
+        "description": "General Multi-Specialty Hospital providing accessible public health services."
+    },
+    {
+        "id": "F6A7B8C9-D0E1-2345-FGHI-6789012345FG",
+        "name": "Rose Garden Entry CCTV",
+        "type": "CCTV Zone",
+        "latitude": 30.7490,
+        "longitude": 76.7820,
+        "description": "Security-monitored entrance with 24/7 CCTV and bright street lighting."
+    },
+    {
+        "id": "G7B8C9D0-E1F2-3456-GHIJ-7890123456GH",
+        "name": "Sector 26 Police Station",
+        "type": "Police",
+        "latitude": 30.7320,
+        "longitude": 76.8040,
+        "description": "Police presence serving the educational and industrial belt of Sector 26."
+    },
+    {
+        "id": "H8C9D0E1-F2A3-4567-HIJK-8901234567HI",
+        "name": "GMCH Sector 32",
+        "type": "Hospital",
+        "latitude": 30.7100,
+        "longitude": 76.7850,
+        "description": "Government Medical College and Hospital serving the southern sectors."
+    },
+    {
+        "id": "I9D0E1F2-A3B4-5678-IJKL-9012345678IJ",
+        "name": "Sukhna Lake Entry CCTV",
+        "type": "CCTV Zone",
+        "latitude": 30.7420,
+        "longitude": 76.8120,
+        "description": "Safety-monitored tourist entry point with high visibility and camera coverage."
+    },
+    {
+        "id": "J1K2L3M4-N5O6-7890-PQRS-1234567890JK",
+        "name": "Sector 22 Police Post",
+        "type": "Police",
+        "latitude": 30.7360,
+        "longitude": 76.7900,
+        "description": "Beat post monitoring the busy Sector 22 market and residential area."
+    },
+    {
+        "id": "K2L3M4N5-O6P7-8901-QRST-2345678901KL",
+        "name": "Sector 22 Market CCTV Zone",
+        "type": "CCTV Zone",
+        "latitude": 30.7370,
+        "longitude": 76.7920,
+        "description": "Dense CCTV network covering the main shopping streets and entry/exit points."
+    },
+    {
+        "id": "L3M4N5O6-P7Q8-9012-RSTU-3456789012LM",
+        "name": "Sector 44 Civil Hospital",
+        "type": "Hospital",
+        "latitude": 30.7040,
+        "longitude": 76.7920,
+        "description": "Civil hospital providing emergency and outpatient services to southern Chandigarh residents."
+    },
+    {
+        "id": "M4N5O6P7-Q8R9-0123-STUV-4567890123MN",
+        "name": "Sector 36 Police Station",
+        "type": "Police",
+        "latitude": 30.7170,
+        "longitude": 76.7740,
+        "description": "Police station covering Sectors 35, 36 and surrounding residential areas."
+    },
+    {
+        "id": "N5O6P7Q8-R9S0-1234-TUVW-5678901234NO",
+        "name": "Sector 43 Bus Stand CCTV",
+        "type": "CCTV Zone",
+        "latitude": 30.7080,
+        "longitude": 76.7980,
+        "description": "High-footfall inter-state bus terminal with comprehensive CCTV surveillance."
+    },
+    {
+        "id": "O6P7Q8R9-S0T1-2345-UVWX-6789012345OP",
+        "name": "Sector 11 Police Post",
+        "type": "Police",
+        "latitude": 30.7530,
+        "longitude": 76.7700,
+        "description": "Police post near major civic offices and the High Court area."
+    },
+    {
+        "id": "P7Q8R9S0-T1U2-3456-VWXY-7890123456PQ",
+        "name": "Sector 19 Safe Zone",
+        "type": "Safe Zone",
+        "latitude": 30.7450,
+        "longitude": 76.7750,
+        "description": "Well-lit residential zone with active community watch and frequent police patrol."
+    },
+    {
+        "id": "Q8R9S0T1-U2V3-4567-WXYZ-8901234567QR",
+        "name": "Sector 38 Clinic",
+        "type": "Hospital",
+        "latitude": 30.7150,
+        "longitude": 76.7800,
+        "description": "Government health clinic with first-aid and emergency stabilisation facilities."
+    },
+    {
+        "id": "R9S0T1U2-V3W4-5678-XYZA-9012345678RS",
+        "name": "Sector 47 Police Post",
+        "type": "Police",
+        "latitude": 30.6940,
+        "longitude": 76.7870,
+        "description": "Police beat covering the southern rim of the city near Sector 47."
+    },
+    {
+        "id": "S0T1U2V3-W4X5-6789-YZAB-0123456789ST",
+        "name": "Sector 47 Safe Zone Lights",
+        "type": "Safe Zone",
+        "latitude": 30.6960,
+        "longitude": 76.7840,
+        "description": "Well-lit pathway with emergency callboxes installed by municipal authorities."
+    },
+    {
+        "id": "T1U2V3W4-X5Y6-7890-ZABC-1234567890TU",
+        "name": "Sector 14 CCTV Corridor",
+        "type": "CCTV Zone",
+        "latitude": 30.7570,
+        "longitude": 76.7720,
+        "description": "Camera-monitored corridor near Panjab University campus entrance."
+    },
+    {
+        "id": "U2V3W4X5-Y6Z7-8901-ABCD-2345678901UV",
+        "name": "Sector 15 Police Chowki",
+        "type": "Police",
+        "latitude": 30.7560,
+        "longitude": 76.7780,
+        "description": "Police checkpost near the university belt, active round the clock."
+    },
+    {
+        "id": "V3W4X5Y6-Z7A8-9012-BCDE-3456789012VW",
+        "name": "Sector 27 Safe Zone",
+        "type": "Safe Zone",
+        "latitude": 30.7300,
+        "longitude": 76.8060,
+        "description": "Residential safe zone with active night patrol and CCTV at key intersections."
+    },
+    {
+        "id": "W4X5Y6Z7-A8B9-0123-CDEF-4567890123WX",
+        "name": "Sector 41 Health Centre",
+        "type": "Hospital",
+        "latitude": 30.7070,
+        "longitude": 76.7950,
+        "description": "Community health centre providing emergency first aid and ambulance coordination."
+    },
+    {
+        "id": "X5Y6Z7A8-B9C0-1234-DEFG-5678901234XY",
+        "name": "Elante Mall CCTV Zone",
+        "type": "CCTV Zone",
+        "latitude": 30.7080,
+        "longitude": 76.8010,
+        "description": "High-security zone around the shopping complex with dense CCTV and security guards."
+    },
+    {
+        "id": "Y6Z7A8B9-C0D1-2345-EFGH-6789012345YZ",
+        "name": "Sector 37 Police Station",
+        "type": "Police",
+        "latitude": 30.7190,
+        "longitude": 76.7800,
+        "description": "Fully staffed police station serving Sectors 37, 38, 39 and surrounding neighbourhoods."
+    },
+    {
+        "id": "Z7A8B9C0-D1E2-3456-FGHI-7890123456ZA",
+        "name": "Sector 21 CCTV Network",
+        "type": "CCTV Zone",
+        "latitude": 30.7390,
+        "longitude": 76.7870,
+        "description": "Multi-camera surveillance network installed at all major junctions in Sector 21."
+    },
+    {
+        "id": "A8B9C0D1-E2F3-4567-GHIJ-8901234567AB",
+        "name": "Sector 23 Safe Zone",
+        "type": "Safe Zone",
+        "latitude": 30.7340,
+        "longitude": 76.7960,
+        "description": "Residential sector with street-level emergency call points and bright lighting."
+    },
+    {
+        "id": "B9C0D1E2-F3A4-5678-HIJK-9012345678BC",
+        "name": "Sector 33 Dispensary",
+        "type": "Hospital",
+        "latitude": 30.7200,
+        "longitude": 76.7900,
+        "description": "Government dispensary offering basic emergency care and ambulance dispatch."
+    },
+    {
+        "id": "C0D1E2F3-A4B5-6789-IJKL-0123456789CD",
+        "name": "Sector 39 Police Beat Box",
+        "type": "Police",
+        "latitude": 30.7130,
+        "longitude": 76.7850,
+        "description": "Round-the-clock beat box providing immediate police response in the sector."
+    },
+    {
+        "id": "D1E2F3A4-B5C6-7890-JKLM-1234567890DE",
+        "name": "Capitol Complex Entry CCTV",
+        "type": "CCTV Zone",
+        "latitude": 30.7620,
+        "longitude": 76.8060,
+        "description": "Secured government zone with multi-layer CCTV and police presence."
+    }
+]
